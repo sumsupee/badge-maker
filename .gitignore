@@ -1,0 +1,9 @@
+# Exclude all CSV files
+*.csv
+
+# Exclude output folder in main directory
+output/
+
+# Exclude output folders in any subdirectory
+**/output/
+
